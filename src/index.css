@@ -52,10 +52,9 @@
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
+  padding: 0;
   min-height: 100vh;
+  overflow-x: hidden;
 }
 
 /* @media (prefers-color-scheme: light) {
